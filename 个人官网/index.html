@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人官网</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="container">
+            <img src="images/f8805bb6a8be2f5891e2042380d3f241.jpg" alt="头像" class="avatar">
+            <h1>周嘉成</h1>
+            <p class="lead">UI设计师 | 向阳而生</p>
+            <div class="social-media">
+                <a href="tel:18850419880">18850419880</a>
+                <a href="mailto:771429335@qq.com">771429335@qq.com</a>
+                <a href="#">ZJC666666</a>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>关于我</h2>
+            <div class="introduction">
+                <h3>个人介绍</h3>
+                <p>出生于福建福州的海边-平潭县，有事没事就喜欢宅着，喜欢从 0 到 1 完成作品，享受学习与尝试的过程。</p>
+                <p>这个网站是我用 Trae 做的第一个个人主页，用来记录成长与作品。</p>
+            </div>
+            
+            <div class="about-details">
+                <div class="timeline">
+                    <h3>工作与项目经历</h3>
+                    <ul>
+                        <li>
+                            <span class="timeline-date">2022 - 至今</span>
+                            <p class="timeline-title">在 东鹏饮料集团担任 UI 设计师</p>
+                        </li>
+                        <li>
+                            <span class="timeline-date">2022</span>
+                            <p class="timeline-title">参与了鹏讯通、东鹏商户 小程序 的改版项目</p>
+                        </li>
+                        <li>
+                            <span class="timeline-date">2020</span>
+                            <p class="timeline-title">毕业于闽江学院  视觉传达设计</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skills-section">
+                    <h3>技能栈</h3>
+                    <div class="skills-category">
+                        <h4>专业技能</h4>
+                        <div class="skill-tags">
+                            <span>Photoshop</span>
+                            <span>Illustrator</span>
+                            <span>Sketch</span>
+                            <span>Figma</span>
+                            <span>C4D</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h4>兴趣爱好</h4>
+                        <div class="skill-tags">
+                            <span>篮球</span>
+                            <span>跑步</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container">
+            <h2>作品集</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-modal-target="#portfolio-modal-1">
+                    <img src="images/111.png" alt="设计作品集">
+                    <h3>设计作品集</h3>
+                    <p>这是我的【作品类型】作品，从设计到需求均独立完成</p>
+                </div>
+                <div class="portfolio-item" data-modal-target="#portfolio-modal-2">
+                    <img src="images/222.png" alt="2025年作品集">
+                    <h3>2025年作品集</h3>
+                    <p>这是一份自己对2025年的工作复盘，以用户为中心，用视觉语言构建清晰、舒适的界面体验</p>
+                </div>
+                <div class="portfolio-item" data-modal-target="#portfolio-modal-3">
+                    <img src="images/333.png" alt="日常练习">
+                    <h3>日常练习</h3>
+                    <p>专注 UI 界面设计与用户体验，作品呈现从需求分析、视觉设计到界面落地的完整设计思考与实战成果。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>联系方式</h2>
+            <div class="contact-info">
+                <p>电话：<a href="tel:18850419880">18850419880</a></p>
+                <p>邮箱：<a href="mailto:771429335@qq.com">771429335@qq.com</a></p>
+                <p>微信号：ZJC666666</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 个人官网</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Portfolio Modal -->
+    <div class="modal" id="portfolio-modal-1">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="images/111.png" alt="设计作品集" class="modal-img">
+            <h2>设计作品集</h2>
+            <div class="modal-body">
+                <img src="images/设计作品集/01.jpg" alt="设计作品集详情 1">
+                <img src="images/设计作品集/02.jpg" alt="设计作品集详情 2">
+                <img src="images/设计作品集/03.jpg" alt="设计作品集详情 3">
+                <img src="images/设计作品集/04.jpg" alt="设计作品集详情 4">
+                <img src="images/设计作品集/05.jpg" alt="设计作品集详情 5">
+                <img src="images/设计作品集/06.jpg" alt="设计作品集详情 6">
+                <img src="images/设计作品集/07.jpg" alt="设计作品集详情 7">
+                <img src="images/设计作品集/08.jpg" alt="设计作品集详情 8">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="portfolio-modal-2">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="images/222.png" alt="2025年作品集" class="modal-img">
+            <h2>2025年作品集</h2>
+            <div class="modal-body">
+                <img src="images/2025-图片/4.png" alt="2025年作品集详情 1">
+                <img src="images/2025-图片/5.png" alt="2025年作品集详情 2">
+                <img src="images/2025-图片/6.png" alt="2025年作品集详情 3">
+                <img src="images/2025-图片/7.png" alt="2025年作品集详情 4">
+                <img src="images/2025-图片/8.png" alt="2025年作品集详情 5">
+                <img src="images/2025-图片/9.png" alt="2025年作品集详情 6">
+                <img src="images/2025-图片/10.png" alt="2025年作品集详情 7">
+                <img src="images/2025-图片/11.png" alt="2025年作品集详情 8">
+                <img src="images/2025-图片/12.png" alt="2025年作品集详情 9">
+                <img src="images/2025-图片/13.png" alt="2025年作品集详情 10">
+                <img src="images/2025-图片/18.png" alt="2025年作品集详情 11">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="portfolio-modal-3">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="images/333.png" alt="日常练习" class="modal-img">
+            <h2>日常练习</h2>
+            <div class="modal-body">
+                <img src="images/日常练习/1.png" alt="日常练习详情 1">
+                <img src="images/日常练习/3.png" alt="日常练习详情 2">
+                <img src="images/日常练习/4.png" alt="日常练习详情 3">
+                <img src="images/日常练习/5.png" alt="日常练习详情 4">
+                <img src="images/日常练习/6.png" alt="日常练习详情 5">
+                <img src="images/日常练习/7.png" alt="日常练习详情 6">
+                <img src="images/日常练习/8.png" alt="日常练习详情 7">
+                <img src="images/日常练习/9.png" alt="日常练习详情 8">
+                <img src="images/日常练习/10.png" alt="日常练习详情 9">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
